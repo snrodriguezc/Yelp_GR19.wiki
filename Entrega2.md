@@ -1,4 +1,3 @@
 # Entregables
 * Informe:
-[Proyecto1_Etapa2_GR19.pdf](https://github.com/snrodriguezc/Yelp_GR19/files/9834876/Proyecto1_Etapa2_GR19.pdf)
 * Video:
