@@ -1,3 +1,3 @@
 # Entregables
 * Informe:
-* Video:
+* Video: https://youtu.be/fjoWNtMqNPc
